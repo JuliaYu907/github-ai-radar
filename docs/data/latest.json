@@ -1,105 +1,10 @@
 {
-  "generated_at": "2026-12-28T18:18:20.665724+00:00",
+  "generated_at": "2026-12-29T16:04:30.481423+00:00",
   "methodology": "Ranked by hotness_score = today_stars(0.4) + growth_rate(0.3) + recency(0.15) + base_stars(0.15)",
   "emerging_methodology": "Emerging ranking requires verified growth, low prior exposure, recent creation or discovery, and applies a 30-day cooldown after selection.",
   "ai_llm_core_top10": [
     {
       "rank": 1,
-      "full_name": "Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "about": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "readme_highlight": "Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for...",
-      "intro": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for...",
-      "intro_en": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for...",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 22408,
-      "forks": 2952,
-      "issues": 32,
-      "today_stars": 1851,
-      "growth_score": 1851.0,
-      "growth_source": "trending",
-      "growth_confidence": "high",
-      "hotness_score": 23.11,
-      "score_breakdown": {
-        "today_stars": 13.025842,
-        "growth_rate": 6.512921,
-        "recency": 1.405978,
-        "base_stars": 2.167769
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-11-04",
-      "trend_7d": [
-        {
-          "date": "2026-12-18",
-          "growth": 29.3,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 44.3,
-          "confidence": "medium"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 360.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 995.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 1295.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 1578.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 1851.0,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "accelerating",
-      "created_at": "2026-02-20T08:22:45Z",
-      "topics": [
-        "aggregator",
-        "feishu-bot",
-        "llm",
-        "mcp",
-        "news",
-        "openclaw",
-        "personal-assistant",
-        "python",
-        "webhook"
-      ],
-      "url": "https://github.com/Thysrael/Horizon",
-      "rank_change": null,
-      "emerging_score": 20.94,
-      "emerging_evidence": {
-        "repo_age_days": 311,
-        "first_observed_days": 54,
-        "observations_in_lookback": 19,
-        "prior_main_rank_days": 4,
-        "prior_emerging_rank_days": 1,
-        "acceleration_ratio": 1.44,
-        "signals": []
-      }
-    },
-    {
-      "rank": 2,
       "full_name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "about": "Autonomous Hacking Agent for Red Team",
@@ -111,29 +16,24 @@
       "summary": "",
       "summary_en": "",
       "language": "Python",
-      "stars": 27538,
-      "forks": 4837,
-      "issues": 107,
-      "today_stars": 1547,
-      "growth_score": 1547.0,
+      "stars": 29692,
+      "forks": 5238,
+      "issues": 110,
+      "today_stars": 2514,
+      "growth_score": 2514.0,
       "growth_source": "trending",
       "growth_confidence": "high",
-      "hotness_score": 22.78,
+      "hotness_score": 24.06,
       "score_breakdown": {
-        "today_stars": 12.715428,
-        "growth_rate": 6.357714,
-        "recency": 1.492119,
-        "base_stars": 2.212378
+        "today_stars": 13.555611,
+        "growth_rate": 6.777806,
+        "recency": 1.497646,
+        "base_stars": 2.228675
       },
       "discovery_status": "verified",
       "watchlist": false,
       "first_observed_at": "2026-12-06",
       "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 801.1,
-          "confidence": "high"
-        },
         {
           "date": "2026-12-23",
           "growth": 595.9,
@@ -163,6 +63,11 @@
           "date": "2026-12-28",
           "growth": 1547.0,
           "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 2514.0,
+          "confidence": "high"
         }
       ],
       "trend_ready": true,
@@ -186,161 +91,213 @@
       ],
       "url": "https://github.com/BitterSecurity/Decepticon",
       "rank_change": null,
-      "emerging_score": -7.81,
+      "emerging_score": -8.0,
       "emerging_evidence": {
-        "repo_age_days": 570,
+        "repo_age_days": 571,
         "first_observed_days": 22,
-        "observations_in_lookback": 19,
-        "prior_main_rank_days": 19,
+        "observations_in_lookback": 20,
+        "prior_main_rank_days": 20,
         "prior_emerging_rank_days": 1,
-        "acceleration_ratio": 2.45,
+        "acceleration_ratio": 2.43,
+        "signals": []
+      }
+    },
+    {
+      "rank": 2,
+      "full_name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "about": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "readme_highlight": "Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for...",
+      "intro": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for...",
+      "intro_en": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for...",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 23463,
+      "forks": 3044,
+      "issues": 50,
+      "today_stars": 1223,
+      "growth_score": 1223.0,
+      "growth_source": "trending",
+      "growth_confidence": "high",
+      "hotness_score": 21.66,
+      "score_breakdown": {
+        "today_stars": 12.308865,
+        "growth_rate": 6.154433,
+        "recency": 1.019079,
+        "base_stars": 2.177724
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-11-04",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 44.3,
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 360.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 995.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 1295.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 1578.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 1851.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 1223.0,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "accelerating",
+      "created_at": "2026-02-20T08:22:45Z",
+      "topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
+      ],
+      "url": "https://github.com/Thysrael/Horizon",
+      "rank_change": null,
+      "emerging_score": 16.02,
+      "emerging_evidence": {
+        "repo_age_days": 312,
+        "first_observed_days": 55,
+        "observations_in_lookback": 20,
+        "prior_main_rank_days": 5,
+        "prior_emerging_rank_days": 1,
+        "acceleration_ratio": 0.78,
         "signals": []
       }
     },
     {
       "rank": 3,
-      "full_name": "NVIDIA/warp",
-      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "about": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "readme_highlight": "Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU.",
-      "intro": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "intro_en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "intro_zh": "",
-      "intro_source": "about",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 8566,
-      "forks": 861,
-      "issues": 0,
-      "today_stars": 680,
-      "growth_score": 680.0,
-      "growth_source": "trending",
-      "growth_confidence": "high",
-      "hotness_score": 18.9,
-      "score_breakdown": {
-        "today_stars": 11.293813,
-        "growth_rate": 5.646907,
-        "recency": 0.0,
-        "base_stars": 1.959686
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-12-27",
-      "trend_7d": [
-        {
-          "date": "2026-12-27",
-          "growth": 208.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 680.0,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": false,
-      "streak_days": 2,
-      "lifecycle": "building",
-      "created_at": null,
-      "topics": [],
-      "url": "https://github.com/NVIDIA/warp",
-      "rank_change": null,
-      "emerging_score": 34.2,
-      "emerging_evidence": {
-        "repo_age_days": null,
-        "first_observed_days": 1,
-        "observations_in_lookback": 1,
-        "prior_main_rank_days": 1,
-        "prior_emerging_rank_days": 1,
-        "acceleration_ratio": 3.27,
-        "signals": [
-          "newly_discovered",
-          "accelerating"
-        ]
-      }
-    },
-    {
-      "rank": 4,
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "about": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "readme_highlight": "- Code: Core is licensed under AGPL-3.0; sdk/ and examples/ are MIT. Third-party notices live in THIRDPARTYNOTICES.md. - Brand and assets: The DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0; please use your own name and assets when shipping modified builds (ASSETS.md). - Derivatives:...",
-      "intro": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑. - Code: Core is licensed under AGPL-3.0; sdk/ and examples/ are MIT. Third-party notices live in THIRDPARTYNOTICES.md. - Brand and assets: The DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0; please use your own name and assets when shipping modified builds (ASSETS.md). - Derivatives:...",
-      "intro_en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑. - Code: Core is licensed under AGPL-3.0; sdk/ and examples/ are MIT. Third-party notices live in THIRDPARTYNOTICES.md. - Brand and assets: The DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0; please use your own name and assets when shipping modified builds (ASSETS.md). - Derivatives:...",
+      "full_name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "about": "The agent that grows with you",
+      "readme_highlight": "If your antivirus (Bitdefender, Windows Defender, etc.) quarantines uv.exe from the Hermes bin folder (%LOCALAPPDATA%\\hermes\\bin\\uv.exe), this is a false positive. The file is Astral's uv — the Rust Python package manager Hermes bundles to manage its Python environment. ML-based antivirus engines commonly flag...",
+      "intro": "The agent that grows with you. If your antivirus (Bitdefender, Windows Defender, etc.) quarantines uv.exe from the Hermes bin folder (%LOCALAPPDATA%\\hermes\\bin\\uv.exe), this is a false positive. The file is Astral's uv — the Rust Python package manager Hermes bundles to manage its Python environment. ML-based antivirus engines commonly flag...",
+      "intro_en": "The agent that grows with you. If your antivirus (Bitdefender, Windows Defender, etc.) quarantines uv.exe from the Hermes bin folder (%LOCALAPPDATA%\\hermes\\bin\\uv.exe), this is a false positive. The file is Astral's uv — the Rust Python package manager Hermes bundles to manage its Python environment. ML-based antivirus engines commonly flag...",
       "intro_zh": "",
       "intro_source": "about+readme",
       "summary": "",
       "summary_en": "",
-      "language": "Dart",
-      "stars": 83217,
-      "forks": 3457,
-      "issues": 2213,
-      "today_stars": 0,
-      "growth_score": 1674.4,
-      "growth_source": "history_delta",
+      "language": "Python",
+      "stars": 277270,
+      "forks": 63775,
+      "issues": 58420,
+      "today_stars": 365,
+      "growth_score": 365.0,
+      "growth_source": "trending",
       "growth_confidence": "high",
-      "hotness_score": 10.34,
+      "hotness_score": 19.54,
       "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 6.426174,
-        "recency": 1.461178,
-        "base_stars": 2.451691
+        "today_stars": 10.21884,
+        "growth_rate": 5.10942,
+        "recency": 1.497229,
+        "base_stars": 2.712141
       },
       "discovery_status": "verified",
       "watchlist": false,
-      "first_observed_at": "2026-12-25",
+      "first_observed_at": "2026-04-09",
       "trend_7d": [
         {
+          "date": "2026-12-23",
+          "growth": 254.8,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 246.0,
+          "confidence": "high"
+        },
+        {
           "date": "2026-12-25",
-          "growth": 2386.0,
+          "growth": 243.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 233.6,
           "confidence": "high"
         },
         {
           "date": "2026-12-27",
-          "growth": 2202.7,
+          "growth": 220.3,
           "confidence": "high"
         },
         {
           "date": "2026-12-28",
-          "growth": 1674.4,
+          "growth": 275.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 365.0,
           "confidence": "high"
         }
       ],
-      "trend_ready": false,
-      "streak_days": 3,
-      "lifecycle": "building",
-      "created_at": "2026-10-25T08:09:52Z",
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "steady",
+      "created_at": "2025-07-22T22:22:28Z",
       "topics": [
+        "ai",
         "ai-agent",
-        "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-tui",
-        "flutter",
-        "llm"
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
       ],
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/NousResearch/hermes-agent",
       "rank_change": null,
-      "emerging_score": 33.39,
+      "emerging_score": -33.95,
       "emerging_evidence": {
-        "repo_age_days": 64,
-        "first_observed_days": 3,
-        "observations_in_lookback": 2,
-        "prior_main_rank_days": 2,
-        "prior_emerging_rank_days": 1,
-        "acceleration_ratio": 0.73,
-        "signals": [
-          "recently_created"
-        ]
+        "repo_age_days": 524,
+        "first_observed_days": 264,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 27,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.5,
+        "signals": []
       }
     },
     {
-      "rank": 5,
+      "rank": 4,
       "full_name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "about": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
@@ -352,29 +309,24 @@
       "summary": "",
       "summary_en": "",
       "language": "Go",
-      "stars": 56150,
-      "forks": 20094,
-      "issues": 276,
+      "stars": 57659,
+      "forks": 20645,
+      "issues": 301,
       "today_stars": 0,
-      "growth_score": 1384.1,
+      "growth_score": 1663.6,
       "growth_source": "history_delta",
       "growth_confidence": "high",
-      "hotness_score": 10.13,
+      "hotness_score": 10.29,
       "score_breakdown": {
         "today_stars": 0.0,
-        "growth_rate": 6.261465,
-        "recency": 1.499611,
-        "base_stars": 2.366554
+        "growth_rate": 6.420576,
+        "recency": 1.498304,
+        "base_stars": 2.372292
       },
       "discovery_status": "verified",
       "watchlist": false,
       "first_observed_at": "2026-12-12",
       "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 1055.1,
-          "confidence": "high"
-        },
         {
           "date": "2026-12-23",
           "growth": 1022.3,
@@ -404,11 +356,16 @@
           "date": "2026-12-28",
           "growth": 1384.1,
           "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 1663.6,
+          "confidence": "high"
         }
       ],
       "trend_ready": true,
       "streak_days": 7,
-      "lifecycle": "steady",
+      "lifecycle": "accelerating",
       "created_at": "2026-10-08T21:14:39Z",
       "topics": [
         "ai",
@@ -434,14 +391,98 @@
       ],
       "url": "https://github.com/BaaRai/ARTEX",
       "rank_change": null,
-      "emerging_score": 1.17,
+      "emerging_score": -0.22,
       "emerging_evidence": {
-        "repo_age_days": 80,
-        "first_observed_days": 15,
-        "observations_in_lookback": 15,
-        "prior_main_rank_days": 15,
+        "repo_age_days": 81,
+        "first_observed_days": 16,
+        "observations_in_lookback": 16,
+        "prior_main_rank_days": 16,
         "prior_emerging_rank_days": 1,
-        "acceleration_ratio": 1.29,
+        "acceleration_ratio": 1.34,
+        "signals": [
+          "recently_created"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "about": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "readme_highlight": "- Code: Core is licensed under AGPL-3.0; sdk/ and examples/ are MIT. Third-party notices live in THIRDPARTYNOTICES.md. - Brand and assets: The DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0; please use your own name and assets when shipping modified builds (ASSETS.md). - Derivatives:...",
+      "intro": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑. - Code: Core is licensed under AGPL-3.0; sdk/ and examples/ are MIT. Third-party notices live in THIRDPARTYNOTICES.md. - Brand and assets: The DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0; please use your own name and assets when shipping modified builds (ASSETS.md). - Derivatives:...",
+      "intro_en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑. - Code: Core is licensed under AGPL-3.0; sdk/ and examples/ are MIT. Third-party notices live in THIRDPARTYNOTICES.md. - Brand and assets: The DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0; please use your own name and assets when shipping modified builds (ASSETS.md). - Derivatives:...",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Dart",
+      "stars": 84483,
+      "forks": 3496,
+      "issues": 2239,
+      "today_stars": 0,
+      "growth_score": 1395.7,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 10.2,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 6.268684,
+        "recency": 1.473196,
+        "base_stars": 2.454959
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-12-25",
+      "trend_7d": [
+        {
+          "date": "2026-12-25",
+          "growth": 2386.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 2202.7,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 1674.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 1395.7,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": false,
+      "streak_days": 4,
+      "lifecycle": "building",
+      "created_at": "2026-10-25T08:09:52Z",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "rank_change": null,
+      "emerging_score": 29.75,
+      "emerging_evidence": {
+        "repo_age_days": 65,
+        "first_observed_days": 4,
+        "observations_in_lookback": 3,
+        "prior_main_rank_days": 3,
+        "prior_emerging_rank_days": 1,
+        "acceleration_ratio": 0.67,
         "signals": [
           "recently_created"
         ]
@@ -460,29 +501,24 @@
       "summary": "",
       "summary_en": "",
       "language": "JavaScript",
-      "stars": 330892,
-      "forks": 48170,
+      "stars": 331534,
+      "forks": 48242,
       "issues": 314,
       "today_stars": 0,
-      "growth_score": 769.9,
+      "growth_score": 707.8,
       "growth_source": "history_delta",
-      "growth_confidence": "medium",
-      "hotness_score": 9.91,
+      "growth_confidence": "high",
+      "hotness_score": 9.46,
       "score_breakdown": {
         "today_stars": 0.0,
-        "growth_rate": 5.75424,
-        "recency": 1.407928,
-        "base_stars": 2.750401
+        "growth_rate": 5.681541,
+        "recency": 1.026613,
+        "base_stars": 2.75082
       },
       "discovery_status": "verified",
       "watchlist": false,
       "first_observed_at": "2026-05-19",
       "trend_7d": [
-        {
-          "date": "2026-12-19",
-          "growth": 331.0,
-          "confidence": "high"
-        },
         {
           "date": "2026-12-20",
           "growth": 565.6,
@@ -512,6 +548,11 @@
           "date": "2026-12-28",
           "growth": 769.9,
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 707.8,
+          "confidence": "high"
         }
       ],
       "trend_ready": true,
@@ -530,115 +571,19 @@
       ],
       "url": "https://github.com/affaan-m/ECC",
       "rank_change": null,
-      "emerging_score": -3.89,
+      "emerging_score": -7.04,
       "emerging_evidence": {
-        "repo_age_days": 344,
-        "first_observed_days": 223,
-        "observations_in_lookback": 15,
-        "prior_main_rank_days": 15,
+        "repo_age_days": 345,
+        "first_observed_days": 224,
+        "observations_in_lookback": 16,
+        "prior_main_rank_days": 16,
         "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.42,
+        "acceleration_ratio": 1.15,
         "signals": []
       }
     },
     {
       "rank": 7,
-      "full_name": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "about": "The Open Standard for Generative UI",
-      "readme_highlight": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive messages in...",
-      "intro": "The Open Standard for Generative UI. OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive messages in...",
-      "intro_en": "The Open Standard for Generative UI. OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive messages in...",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "TypeScript",
-      "stars": 28017,
-      "forks": 1822,
-      "issues": 334,
-      "today_stars": 0,
-      "growth_score": 700.8,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 9.39,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 5.67295,
-        "recency": 1.496653,
-        "base_stars": 2.21611
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-12-04",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 75.2,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 163.5,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 221.9,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 301.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 910.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 739.7,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 700.8,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "accelerating",
-      "created_at": "2024-12-02T10:40:06Z",
-      "topics": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "url": "https://github.com/thesysdev/openui",
-      "rank_change": null,
-      "emerging_score": -4.73,
-      "emerging_evidence": {
-        "repo_age_days": 756,
-        "first_observed_days": 24,
-        "observations_in_lookback": 22,
-        "prior_main_rank_days": 14,
-        "prior_emerging_rank_days": 1,
-        "acceleration_ratio": 1.08,
-        "signals": []
-      }
-    },
-    {
-      "rank": 8,
       "full_name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "about": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
@@ -650,29 +595,24 @@
       "summary": "",
       "summary_en": "",
       "language": "TypeScript",
-      "stars": 224951,
-      "forks": 11736,
-      "issues": 1214,
+      "stars": 225382,
+      "forks": 11760,
+      "issues": 1248,
       "today_stars": 0,
-      "growth_score": 395.6,
+      "growth_score": 475.2,
       "growth_source": "history_delta",
       "growth_confidence": "high",
-      "hotness_score": 9.3,
+      "hotness_score": 9.46,
       "score_breakdown": {
         "today_stars": 0.0,
-        "growth_rate": 5.178925,
-        "recency": 1.457394,
-        "base_stars": 2.666889
+        "growth_rate": 5.337254,
+        "recency": 1.454729,
+        "base_stars": 2.667303
       },
       "discovery_status": "verified",
       "watchlist": false,
       "first_observed_at": "2026-04-13",
       "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 357.5,
-          "confidence": "high"
-        },
         {
           "date": "2026-12-23",
           "growth": 384.2,
@@ -701,6 +641,11 @@
         {
           "date": "2026-12-28",
           "growth": 395.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 475.2,
           "confidence": "high"
         }
       ],
@@ -731,1637 +676,19 @@
       ],
       "url": "https://github.com/firecrawl/firecrawl",
       "rank_change": null,
-      "emerging_score": -31.54,
+      "emerging_score": -32.91,
       "emerging_evidence": {
-        "repo_age_days": 986,
-        "first_observed_days": 259,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 26,
+        "repo_age_days": 987,
+        "first_observed_days": 260,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 27,
         "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.41,
-        "signals": []
-      }
-    },
-    {
-      "rank": 9,
-      "full_name": "Graphify-Labs/graphify",
-      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "about": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "readme_highlight": "Type /graphify in your AI coding assistant and it maps your entire project (code, docs, PDFs, images, videos) into a knowledge graph you can query instead of grepping through files.",
-      "intro": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. Type /graphify in your AI coding assistant and it maps your entire project (code, docs, PDFs, images, videos) into a knowledge graph you can query instead of grepping through files.",
-      "intro_en": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. Type /graphify in your AI coding assistant and it maps your entire project (code, docs, PDFs, images, videos) into a knowledge graph you can query instead of grepping through files.",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 165923,
-      "forks": 16054,
-      "issues": 2105,
-      "today_stars": 0,
-      "growth_score": 400.8,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 9.23,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 5.1902,
-        "recency": 1.435844,
-        "base_stars": 2.601024
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-07-04",
-      "trend_7d": [
-        {
-          "date": "2026-12-17",
-          "growth": 386.5,
-          "confidence": "medium"
-        },
-        {
-          "date": "2026-12-18",
-          "growth": 349.5,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-19",
-          "growth": 300.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-21",
-          "growth": 408.1,
-          "confidence": "medium"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 365.6,
-          "confidence": "medium"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 296.2,
-          "confidence": "medium"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 400.8,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "steady",
-      "created_at": "2026-04-03T15:49:07Z",
-      "topics": [
-        "ai-agents",
-        "antigravity",
-        "ast",
-        "claude-code",
-        "code-analysis",
-        "code-search",
-        "codex",
-        "cursor",
-        "developer-tools",
-        "gemini",
-        "graphify",
-        "graphrag",
-        "knowledge-graph",
-        "leiden",
-        "llm",
-        "mcp",
-        "openclaw",
-        "rag",
-        "skills",
-        "tree-sitter"
-      ],
-      "url": "https://github.com/Graphify-Labs/graphify",
-      "rank_change": null,
-      "emerging_score": -7.56,
-      "emerging_evidence": {
-        "repo_age_days": 269,
-        "first_observed_days": 177,
-        "observations_in_lookback": 16,
-        "prior_main_rank_days": 15,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.12,
-        "signals": []
-      }
-    },
-    {
-      "rank": 10,
-      "full_name": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "about": "The agent that grows with you",
-      "readme_highlight": "If your antivirus (Bitdefender, Windows Defender, etc.) quarantines uv.exe from the Hermes bin folder (%LOCALAPPDATA%\\hermes\\bin\\uv.exe), this is a false positive. The file is Astral's uv — the Rust Python package manager Hermes bundles to manage its Python environment. ML-based antivirus engines commonly flag...",
-      "intro": "The agent that grows with you. If your antivirus (Bitdefender, Windows Defender, etc.) quarantines uv.exe from the Hermes bin folder (%LOCALAPPDATA%\\hermes\\bin\\uv.exe), this is a false positive. The file is Astral's uv — the Rust Python package manager Hermes bundles to manage its Python environment. ML-based antivirus engines commonly flag...",
-      "intro_en": "The agent that grows with you. If your antivirus (Bitdefender, Windows Defender, etc.) quarantines uv.exe from the Hermes bin folder (%LOCALAPPDATA%\\hermes\\bin\\uv.exe), this is a false positive. The file is Astral's uv — the Rust Python package manager Hermes bundles to manage its Python environment. ML-based antivirus engines commonly flag...",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 276909,
-      "forks": 63669,
-      "issues": 58880,
-      "today_stars": 0,
-      "growth_score": 275.4,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 9.08,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 4.866368,
-        "recency": 1.499936,
-        "base_stars": 2.711859
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-04-09",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 293.2,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 254.8,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 246.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 243.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 233.6,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 220.3,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 275.4,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "steady",
-      "created_at": "2025-07-22T22:22:28Z",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
-        "llm",
-        "nous-research",
-        "openai"
-      ],
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "rank_change": null,
-      "emerging_score": -33.54,
-      "emerging_evidence": {
-        "repo_age_days": 523,
-        "first_observed_days": 263,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 26,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.19,
-        "signals": []
-      }
-    }
-  ],
-  "ai_app_top20": [
-    {
-      "rank": 1,
-      "full_name": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "about": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "readme_highlight": "Agent Reach 没有官方代币、币、投资产品、领取手续费活动、钱包连接，也没有 Solana/Pump.fun 项目。任何借用 Agent Reach 名字、GitHub 地址或作者身份的加密项目都与本仓库无关，请勿据此连接钱包或领取任何费用。",
-      "intro": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. Agent Reach 没有官方代币、币、投资产品、领取手续费活动、钱包连接，也没有 Solana/Pump.fun 项目。任何借用 Agent Reach 名字、GitHub 地址或作者身份的加密项目都与本仓库无关，请勿据此连接钱包或领取任何费用。",
-      "intro_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. Agent Reach 没有官方代币、币、投资产品、领取手续费活动、钱包连接，也没有 Solana/Pump.fun 项目。任何借用 Agent Reach 名字、GitHub 地址或作者身份的加密项目都与本仓库无关，请勿据此连接钱包或领取任何费用。",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 128345,
-      "forks": 11587,
-      "issues": 300,
-      "today_stars": 2228,
-      "growth_score": 2228.0,
-      "growth_source": "trending",
-      "growth_confidence": "high",
-      "hotness_score": 23.8,
-      "score_breakdown": {
-        "today_stars": 13.346617,
-        "growth_rate": 6.673309,
-        "recency": 1.233403,
-        "base_stars": 2.545452
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-04-13",
-      "trend_7d": [
-        {
-          "date": "2026-11-05",
-          "growth": 394.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-11-06",
-          "growth": 494.2,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-11-07",
-          "growth": 325.1,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-11-08",
-          "growth": 302.3,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-11-09",
-          "growth": 318.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 1925.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 2228.0,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "accelerating",
-      "created_at": "2026-02-24T02:10:24Z",
-      "topics": [
-        "agent-infrastructure",
-        "ai-agent",
-        "ai-search",
-        "automation",
-        "bilibili",
-        "claude-code",
-        "cli",
-        "cursor",
-        "free-api",
-        "llm-tools",
-        "mcp",
-        "python",
-        "reddit-scraper",
-        "twitter-scraper",
-        "web-scraper",
-        "xiaohongshu",
-        "youtube-transcript"
-      ],
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "rank_change": null,
-      "emerging_score": 31.69,
-      "emerging_evidence": {
-        "repo_age_days": 307,
-        "first_observed_days": 259,
-        "observations_in_lookback": 1,
-        "prior_main_rank_days": 1,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.16,
-        "signals": []
-      }
-    },
-    {
-      "rank": 2,
-      "full_name": "0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "about": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "readme_highlight": "Third parties: the optional pixel effects route runs pixelfx by Patch, a separate MIT project that you clone yourself; it is not bundled here. Every render writes a CREDITS.txt: keep it with the frames and credit pixelfx in your game. pixelfx in turn credits Sprite Fusion's pixel-art VFX by Hugo Duprez (MIT) and...",
-      "intro": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Third parties: the optional pixel effects route runs pixelfx by Patch, a separate MIT project that you clone yourself; it is not bundled here. Every render writes a CREDITS.txt: keep it with the frames and credit pixelfx in your game. pixelfx in turn credits Sprite Fusion's pixel-art VFX by Hugo Duprez (MIT) and...",
-      "intro_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Third parties: the optional pixel effects route runs pixelfx by Patch, a separate MIT project that you clone yourself; it is not bundled here. Every render writes a CREDITS.txt: keep it with the frames and credit pixelfx in your game. pixelfx in turn credits Sprite Fusion's pixel-art VFX by Hugo Duprez (MIT) and...",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 10431,
-      "forks": 910,
-      "issues": 0,
-      "today_stars": 1490,
-      "growth_score": 1490.0,
-      "growth_source": "trending",
-      "growth_confidence": "high",
-      "hotness_score": 20.98,
-      "score_breakdown": {
-        "today_stars": 12.650477,
-        "growth_rate": 6.325239,
-        "recency": 0.0,
-        "base_stars": 2.002309
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-12-25",
-      "trend_7d": [
-        {
-          "date": "2026-12-25",
-          "growth": 127.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 519.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 770.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 1490.0,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": false,
-      "streak_days": 4,
-      "lifecycle": "building",
-      "created_at": null,
-      "topics": [],
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "rank_change": null,
-      "emerging_score": 31.73,
-      "emerging_evidence": {
-        "repo_age_days": null,
-        "first_observed_days": 3,
-        "observations_in_lookback": 3,
-        "prior_main_rank_days": 3,
-        "prior_emerging_rank_days": 1,
-        "acceleration_ratio": 3.16,
-        "signals": [
-          "newly_discovered",
-          "accelerating"
-        ]
-      }
-    },
-    {
-      "rank": 3,
-      "full_name": "opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "about": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "readme_highlight": "Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. Try the web demo or run MinerU locally.",
-      "intro": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. Try the web demo or run MinerU locally.",
-      "intro_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. Try the web demo or run MinerU locally.",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 88075,
-      "forks": 7147,
-      "issues": 0,
-      "today_stars": 1076,
-      "growth_score": 1076.0,
-      "growth_source": "trending",
-      "growth_confidence": "high",
-      "hotness_score": 20.6,
-      "score_breakdown": {
-        "today_stars": 12.087363,
-        "growth_rate": 6.043682,
-        "recency": 0.0,
-        "base_stars": 2.463969
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-06-26",
-      "trend_7d": [
-        {
-          "date": "2026-06-26",
-          "growth": 644.0,
-          "confidence": null
-        },
-        {
-          "date": "2026-06-27",
-          "growth": 767,
-          "confidence": null
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 51.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 962.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 1076.0,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": false,
-      "streak_days": 5,
-      "lifecycle": "building",
-      "created_at": null,
-      "topics": [],
-      "url": "https://github.com/opendatalab/MinerU",
-      "rank_change": null,
-      "emerging_score": 28.21,
-      "emerging_evidence": {
-        "repo_age_days": null,
-        "first_observed_days": 185,
-        "observations_in_lookback": 2,
-        "prior_main_rank_days": 2,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 2.12,
-        "signals": []
-      }
-    },
-    {
-      "rank": 4,
-      "full_name": "sergebulaev/linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "about": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "readme_highlight": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required.",
-      "intro": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. Claude skills for LinkedIn. 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets...",
-      "intro_en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. Claude skills for LinkedIn. 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets...",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 8718,
-      "forks": 1190,
-      "issues": 0,
-      "today_stars": 911,
-      "growth_score": 911.0,
-      "growth_source": "trending",
-      "growth_confidence": "high",
-      "hotness_score": 19.66,
-      "score_breakdown": {
-        "today_stars": 11.799468,
-        "growth_rate": 5.899734,
-        "recency": 0.0,
-        "base_stars": 1.963492
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-12-26",
-      "trend_7d": [
-        {
-          "date": "2026-12-26",
-          "growth": 33.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 679.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 911.0,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": false,
-      "streak_days": 3,
-      "lifecycle": "building",
-      "created_at": null,
-      "topics": [],
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "rank_change": null,
-      "emerging_score": 31.23,
-      "emerging_evidence": {
-        "repo_age_days": null,
-        "first_observed_days": 2,
-        "observations_in_lookback": 2,
-        "prior_main_rank_days": 2,
-        "prior_emerging_rank_days": 1,
-        "acceleration_ratio": 2.56,
-        "signals": [
-          "newly_discovered",
-          "accelerating"
-        ]
-      }
-    },
-    {
-      "rank": 5,
-      "full_name": "thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "about": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "readme_highlight": "Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.",
-      "intro": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端. Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.",
-      "intro_en": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端. Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Rust",
-      "stars": 3330,
-      "forks": 1528,
-      "issues": 0,
-      "today_stars": 873,
-      "growth_score": 873.0,
-      "growth_source": "trending",
-      "growth_confidence": "high",
-      "hotness_score": 19.34,
-      "score_breakdown": {
-        "today_stars": 11.725787,
-        "growth_rate": 5.862894,
-        "recency": 0.0,
-        "base_stars": 1.755261
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-12-28",
-      "trend_7d": [
-        {
-          "date": "2026-12-28",
-          "growth": 873.0,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": false,
-      "streak_days": 1,
-      "lifecycle": "building",
-      "created_at": null,
-      "topics": [],
-      "url": "https://github.com/thisnick/agent-wechat",
-      "rank_change": null,
-      "emerging_score": 33.31,
-      "emerging_evidence": {
-        "repo_age_days": null,
-        "first_observed_days": 0,
-        "observations_in_lookback": 0,
-        "prior_main_rank_days": 0,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": null,
-        "signals": [
-          "newly_discovered",
-          "low_prior_exposure"
-        ]
-      }
-    },
-    {
-      "rank": 6,
-      "full_name": "morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "about": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "readme_highlight": "Wondering whether you need Hopper, whether your app gets uploaded, or what to do when something breaks? The FAQ has answers, and you're always welcome to ask on Discord.",
-      "intro": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools. Wondering whether you need Hopper, whether your app gets uploaded, or what to do when something breaks? The FAQ has answers, and you're always welcome to ask on Discord.",
-      "intro_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools. Wondering whether you need Hopper, whether your app gets uploaded, or what to do when something breaks? The FAQ has answers, and you're always welcome to ask on Discord.",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "TypeScript",
-      "stars": 513842,
-      "forks": 121794,
-      "issues": 1085,
-      "today_stars": 0,
-      "growth_score": 1311.3,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 10.56,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 6.214729,
-        "recency": 1.500994,
-        "base_stars": 2.845645
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-10-06",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 1087.8,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 1059.4,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 1014.1,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 885.4,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 880.8,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 965.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 1311.3,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "steady",
-      "created_at": "2026-04-14T00:51:32Z",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "blood",
-        "claude-code",
-        "cli",
-        "cpp",
-        "dsh-plugin",
-        "html",
-        "java",
-        "javascript",
-        "linux",
-        "mcp",
-        "nodejs",
-        "python",
-        "rea",
-        "react",
-        "rust",
-        "touhou",
-        "typescript"
-      ],
-      "url": "https://github.com/morluto/rea",
-      "rank_change": null,
-      "emerging_score": -26.3,
-      "emerging_evidence": {
-        "repo_age_days": 258,
-        "first_observed_days": 83,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 26,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.44,
-        "signals": []
-      }
-    },
-    {
-      "rank": 7,
-      "full_name": "heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "about": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "readme_highlight": "Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring...",
-      "intro": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring...",
-      "intro_en": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring...",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "TypeScript",
-      "stars": 115559,
-      "forks": 11117,
-      "issues": 297,
-      "today_stars": 0,
-      "growth_score": 671.9,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 9.65,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 5.636549,
-        "recency": 1.492561,
-        "base_stars": 2.522742
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-04-25",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 528.6,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 714.3,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 607.5,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 412.3,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 531.4,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 579.4,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 671.9,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "steady",
-      "created_at": "2026-03-10T01:51:06Z",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "animation",
-        "claude-code",
-        "ffmpeg",
-        "gsap",
-        "html",
-        "html-to-video",
-        "mcp",
-        "motion-graphics",
-        "puppeteer",
-        "remotion-alternative",
-        "rendering",
-        "typescript",
-        "video-editing",
-        "video-editor",
-        "video-generation"
-      ],
-      "url": "https://github.com/heygen-com/hyperframes",
-      "rank_change": null,
-      "emerging_score": -29.43,
-      "emerging_evidence": {
-        "repo_age_days": 293,
-        "first_observed_days": 247,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 26,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.32,
+        "acceleration_ratio": 1.45,
         "signals": []
       }
     },
     {
       "rank": 8,
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "about": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "readme_highlight": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.",
-      "intro": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "intro_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "intro_zh": "",
-      "intro_source": "about",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 174603,
-      "forks": 18089,
-      "issues": 231,
-      "today_stars": 0,
-      "growth_score": 853.4,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 9.35,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 5.843261,
-        "recency": 0.894453,
-        "base_stars": 2.612059
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-06-21",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 415.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 1255.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 1267.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 1963.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 1280.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 1114.5,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 853.4,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "steady",
-      "created_at": "2025-11-30T11:36:31Z",
-      "topics": [
-        "ai-skills",
-        "antigravity",
-        "claude",
-        "claude-code",
-        "codex",
-        "command-line",
-        "copilot",
-        "cursor-ai",
-        "html5",
-        "kiro",
-        "landing-page",
-        "mobile-ui",
-        "qoder",
-        "react",
-        "tailwindcss",
-        "trae",
-        "ui-design",
-        "uikit",
-        "windsurf-ai"
-      ],
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "rank_change": null,
-      "emerging_score": -29.03,
-      "emerging_evidence": {
-        "repo_age_days": 393,
-        "first_observed_days": 190,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 26,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 0.59,
-        "signals": []
-      }
-    },
-    {
-      "rank": 9,
-      "full_name": "cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "about": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "readme_highlight": "OmniRoute puts the free tiers of dozens of AI providers behind a single /v1 API, along with your paid keys and any custom OpenAI-compatible or Anthropic endpoint. It picks a route for each request and moves to the next provider when one hits its limit. It tracks every quota, so you know what is left, and prompt...",
-      "intro": "11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. OmniRoute puts the free tiers of dozens of AI providers behind a single /v1 API, along with your paid keys and any custom OpenAI-compatible or Anthropic endpoint. It picks a route for each request and...",
-      "intro_en": "11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. OmniRoute puts the free tiers of dozens of AI providers behind a single /v1 API, along with your paid keys and any custom OpenAI-compatible or Anthropic endpoint. It picks a route for each request and...",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "TypeScript",
-      "stars": 97285,
-      "forks": 15613,
-      "issues": 621,
-      "today_stars": 0,
-      "growth_score": 334.2,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 9.02,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 5.033327,
-        "recency": 1.499278,
-        "base_stars": 2.485492
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-07-27",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 199.5,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 236.8,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 215.9,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 256.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 295.7,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 291.2,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 334.2,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "accelerating",
-      "created_at": "2026-02-13T12:38:31Z",
-      "topics": [
-        "a2a",
-        "ai-agents",
-        "ai-gateway",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "cline",
-        "codex",
-        "copilot",
-        "cursor",
-        "deepseek",
-        "free-ai",
-        "gemini",
-        "kimi",
-        "llm-gateway",
-        "mcp",
-        "openai",
-        "openai-proxy",
-        "qwen",
-        "token-saver"
-      ],
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "rank_change": null,
-      "emerging_score": -32.7,
-      "emerging_evidence": {
-        "repo_age_days": 318,
-        "first_observed_days": 154,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 26,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.19,
-        "signals": []
-      }
-    },
-    {
-      "rank": 10,
-      "full_name": "career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "about": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "readme_highlight": "What is career-ops? career-ops (career-ops.org, also known as careerops) is an open-source AI job search that runs locally in your AI coding CLI (Claude Code, Codex, OpenCode and others) and leaves every decision to you. It evaluates job offers against your CV, generates ATS-tailored PDFs, finds the right person to...",
-      "intro": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. What is career-ops? career-ops (career-ops.org, also known as careerops) is an open-source AI job search that runs locally in your AI...",
-      "intro_en": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. What is career-ops? career-ops (career-ops.org, also known as careerops) is an open-source AI job search that runs locally in your AI...",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "JavaScript",
-      "stars": 91307,
-      "forks": 16445,
-      "issues": 925,
-      "today_stars": 0,
-      "growth_score": 306.1,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 8.93,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 4.957539,
-        "recency": 1.496911,
-        "base_stars": 2.471768
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-07-27",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 207.1,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 189.6,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 222.9,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 135.5,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 194.3,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 185.9,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 306.1,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "steady",
-      "created_at": "2026-04-04T18:21:18Z",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "ai-job-search",
-        "ats",
-        "career-ops",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-plugin",
-        "cover-letter",
-        "gemini-cli-extension",
-        "good-first-issue",
-        "interview-preparation",
-        "job-application",
-        "job-board",
-        "job-hunting",
-        "job-search",
-        "job-search-tools",
-        "mcp",
-        "open-source",
-        "resume"
-      ],
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "rank_change": null,
-      "emerging_score": -25.9,
-      "emerging_evidence": {
-        "repo_age_days": 267,
-        "first_observed_days": 154,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 23,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.78,
-        "signals": []
-      }
-    },
-    {
-      "rank": 11,
-      "full_name": "sickn33/agentic-awesome-skills",
-      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "about": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "readme_highlight": "Current release: V23.6.0. AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview. Apply and recovery remain experimental. Read the AAS Core preview guide for local MCP setup and exact trust boundaries.",
-      "intro": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. Current release: V23.6.0. AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview. Apply and recovery remain experimental. Read the AAS Core preview guide for local MCP setup and exact trust boundaries.",
-      "intro_en": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. Current release: V23.6.0. AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview. Apply and recovery remain experimental. Read the AAS Core preview guide for local MCP setup and exact trust boundaries.",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 55709,
-      "forks": 7974,
-      "issues": 10,
-      "today_stars": 0,
-      "growth_score": 312.2,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 8.84,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 4.974564,
-        "recency": 1.500961,
-        "base_stars": 2.364847
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-07-17",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 826.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 539.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 257.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 171.3,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 132.3,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 197.7,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 312.2,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "cooling",
-      "created_at": "2026-01-14T17:48:09Z",
-      "topics": [
-        "agent-skills",
-        "agentic-skills",
-        "ai-agent-skills",
-        "ai-agents",
-        "ai-coding",
-        "ai-workflows",
-        "antigravity",
-        "antigravity-skills",
-        "claude-code",
-        "claude-code-skills",
-        "codex-cli",
-        "codex-skills",
-        "cursor",
-        "cursor-skills",
-        "developer-tools",
-        "gemini-cli",
-        "gemini-skills",
-        "kiro",
-        "mcp",
-        "skill-library"
-      ],
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "rank_change": null,
-      "emerging_score": 8.36,
-      "emerging_evidence": {
-        "repo_age_days": 348,
-        "first_observed_days": 164,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 6,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.87,
-        "signals": []
-      }
-    },
-    {
-      "rank": 12,
-      "full_name": "HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "about": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "readme_highlight": "Vibe-Trading turns finance questions into research reports, runnable backtests and paper portfolios. You can also authorize a supported broker to execute live trades within a mandate you set and can halt. Your funds stay with the broker.",
-      "intro": "\"Vibe-Trading: Your Personal Trading Agent\". Vibe-Trading turns finance questions into research reports, runnable backtests and paper portfolios. You can also authorize a supported broker to execute live trades within a mandate you set and can halt. Your funds stay with the broker.",
-      "intro_en": "\"Vibe-Trading: Your Personal Trading Agent\". Vibe-Trading turns finance questions into research reports, runnable backtests and paper portfolios. You can also authorize a supported broker to execute live trades within a mandate you set and can halt. Your funds stay with the broker.",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 44556,
-      "forks": 6975,
-      "issues": 135,
-      "today_stars": 0,
-      "growth_score": 327.2,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 8.78,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 5.015059,
-        "recency": 1.448594,
-        "base_stars": 2.316505
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-06-04",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 829.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 744.0,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 406.6,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 343.6,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 186.1,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 327.6,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 327.2,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "cooling",
-      "created_at": "2026-04-01T09:52:20Z",
-      "topics": [
-        "ai-agent",
-        "algorithmic-trading",
-        "backtesting",
-        "fintech",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "python",
-        "quantitative-finance",
-        "trading"
-      ],
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "rank_change": null,
-      "emerging_score": -0.89,
-      "emerging_evidence": {
-        "repo_age_days": 271,
-        "first_observed_days": 207,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 10,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.14,
-        "signals": []
-      }
-    },
-    {
-      "rank": 13,
-      "full_name": "farion1231/cc-switch",
-      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "about": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "readme_highlight": "- 90+ provider presets — Pick a preset and enter your key to add a provider, or create a custom configuration. The add panel lets you search by name (including Chinese names) and domain, and a vendor's different plans and regions are merged into one row - Key fields only — Switching replaces only the connection...",
-      "intro": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io. - 90+ provider presets — Pick a preset and enter your key to add a provider, or create a custom configuration. The add panel lets you search by name (including Chinese names) and domain, and a vendor's different plans and regions are merged into one row - Key fields only — Switching replaces only the connection...",
-      "intro_en": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io. - 90+ provider presets — Pick a preset and enter your key to add a provider, or create a custom configuration. The add panel lets you search by name (including Chinese names) and domain, and a vendor's different plans and regions are merged into one row - Key fields only — Switching replaces only the connection...",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Rust",
-      "stars": 164692,
-      "forks": 10663,
-      "issues": 792,
-      "today_stars": 0,
-      "growth_score": 245.6,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 8.78,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 4.767617,
-        "recency": 1.412553,
-        "base_stars": 2.599413
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-04-11",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 263.8,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 277.9,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 273.1,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 261.9,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 195.4,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 200.7,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 245.6,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "steady",
-      "created_at": "2025-08-04T14:16:16Z",
-      "topics": [
-        "ai-tools",
-        "claude-code",
-        "codex",
-        "deepseek-harness",
-        "desktop-app",
-        "grok",
-        "grokbuild",
-        "hermes",
-        "kimi-code",
-        "mcp",
-        "open-source",
-        "opencode",
-        "pi",
-        "provider-management",
-        "rust",
-        "skills",
-        "skills-management",
-        "tauri",
-        "wsl-support"
-      ],
-      "url": "https://github.com/farion1231/cc-switch",
-      "rank_change": null,
-      "emerging_score": -34.17,
-      "emerging_evidence": {
-        "repo_age_days": 511,
-        "first_observed_days": 261,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 26,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.12,
-        "signals": []
-      }
-    },
-    {
-      "rank": 14,
-      "full_name": "paperclipai/paperclip",
-      "description": "The open-source app everyone uses to manage agents at work",
-      "about": "The open-source app everyone uses to manage agents at work",
-      "readme_highlight": "Paperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.",
-      "intro": "The open-source app everyone uses to manage agents at work. Paperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.",
-      "intro_en": "The open-source app everyone uses to manage agents at work. Paperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "TypeScript",
-      "stars": 124979,
-      "forks": 20845,
-      "issues": 7013,
-      "today_stars": 0,
-      "growth_score": 232.4,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 8.76,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 4.719996,
-        "recency": 1.499786,
-        "base_stars": 2.539701
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-10-25",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 223.4,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 199.6,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 205.8,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 216.1,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 201.6,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 197.7,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 232.4,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "steady",
-      "created_at": "2026-03-02T15:01:51Z",
-      "topics": [
-        "acpx",
-        "agent-orchestration",
-        "agent-skills",
-        "agentic-ai",
-        "ai-agents",
-        "ai-engineering",
-        "ai-governance",
-        "ai-tools",
-        "autonomous-agents",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "hermes",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "openclaw",
-        "project-management",
-        "workflow-automation"
-      ],
-      "url": "https://github.com/paperclipai/paperclip",
-      "rank_change": null,
-      "emerging_score": -34.39,
-      "emerging_evidence": {
-        "repo_age_days": 301,
-        "first_observed_days": 64,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 26,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.13,
-        "signals": []
-      }
-    },
-    {
-      "rank": 15,
-      "full_name": "Comfy-Org/ComfyUI",
-      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "about": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "readme_highlight": "- ComfyUI natively supports the latest open-source state of the art models. - It is by far the most optimized inference engine for diffusion models in the world with a focus on local consumer hardware. - Can run even the biggest open source models on as low as 4GB vram + 8GB ram relatively quickly (saturating your GPU...",
-      "intro": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. - ComfyUI natively supports the latest open-source state of the art models. - It is by far the most optimized inference engine for diffusion models in the world with a focus on local consumer hardware. - Can run even the biggest open source models on as low as 4GB vram + 8GB ram relatively quickly (saturating your GPU...",
-      "intro_en": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. - ComfyUI natively supports the latest open-source state of the art models. - It is by far the most optimized inference engine for diffusion models in the world with a focus on local consumer hardware. - Can run even the biggest open source models on as low as 4GB vram + 8GB ram relatively quickly (saturating your GPU...",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 153600,
-      "forks": 18562,
-      "issues": 5974,
-      "today_stars": 0,
-      "growth_score": 209.6,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 8.68,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 4.631017,
-        "recency": 1.461678,
-        "base_stars": 2.584324
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-04-08",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 195.1,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-23",
-          "growth": 169.5,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 171.7,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 146.4,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 146.8,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 225.3,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 209.6,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "steady",
-      "created_at": "2023-01-17T03:15:56Z",
-      "topics": [
-        "ai",
-        "comfy",
-        "comfyui",
-        "python",
-        "pytorch",
-        "stable-diffusion"
-      ],
-      "url": "https://github.com/Comfy-Org/ComfyUI",
-      "rank_change": null,
-      "emerging_score": -34.67,
-      "emerging_evidence": {
-        "repo_age_days": 1441,
-        "first_observed_days": 264,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 26,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.21,
-        "signals": []
-      }
-    },
-    {
-      "rank": 16,
       "full_name": "tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "about": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
@@ -2373,29 +700,24 @@
       "summary": "",
       "summary_en": "",
       "language": "JavaScript",
-      "stars": 114945,
-      "forks": 7914,
-      "issues": 403,
+      "stars": 115303,
+      "forks": 7934,
+      "issues": 407,
       "today_stars": 0,
-      "growth_score": 334.2,
+      "growth_score": 394.7,
       "growth_source": "history_delta",
       "growth_confidence": "high",
-      "hotness_score": 8.67,
+      "hotness_score": 9.18,
       "score_breakdown": {
         "today_stars": 0.0,
-        "growth_rate": 5.033327,
-        "recency": 1.111353,
-        "base_stars": 2.52159
+        "growth_rate": 5.176958,
+        "recency": 1.482954,
+        "base_stars": 2.522262
       },
       "discovery_status": "verified",
       "watchlist": false,
       "first_observed_at": "2026-08-27",
       "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 319.4,
-          "confidence": "high"
-        },
         {
           "date": "2026-12-23",
           "growth": 347.1,
@@ -2424,6 +746,11 @@
         {
           "date": "2026-12-28",
           "growth": 334.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 394.7,
           "confidence": "high"
         }
       ],
@@ -2455,19 +782,123 @@
       ],
       "url": "https://github.com/tt-a1i/archify",
       "rank_change": null,
-      "emerging_score": -12.53,
+      "emerging_score": -14.15,
       "emerging_evidence": {
-        "repo_age_days": 257,
-        "first_observed_days": 122,
-        "observations_in_lookback": 19,
-        "prior_main_rank_days": 17,
+        "repo_age_days": 258,
+        "first_observed_days": 123,
+        "observations_in_lookback": 20,
+        "prior_main_rank_days": 18,
         "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.4,
+        "acceleration_ratio": 1.36,
         "signals": []
       }
     },
     {
-      "rank": 17,
+      "rank": 9,
+      "full_name": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "about": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "readme_highlight": "DeerFlow (Deep Exploration and Efficient Research Flow) is an open-source super agent harness that orchestrates sub-agents, memory, and sandboxes to do almost anything — powered by extensible skills.",
+      "intro": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. DeerFlow (Deep Exploration and Efficient Research Flow) is an open-source super agent harness that orchestrates sub-agents, memory, and sandboxes to do almost anything — powered by extensible skills.",
+      "intro_en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. DeerFlow (Deep Exploration and Efficient Research Flow) is an open-source super agent harness that orchestrates sub-agents, memory, and sandboxes to do almost anything — powered by extensible skills.",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 87400,
+      "forks": 12517,
+      "issues": 1256,
+      "today_stars": 0,
+      "growth_score": 390.3,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 9.12,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 5.167279,
+        "recency": 1.485704,
+        "base_stars": 2.462304
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-04-08",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 39.1,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 18.1,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 27.9,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 21.7,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 23.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 190.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 390.3,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "accelerating",
+      "created_at": "2025-05-07T02:50:19Z",
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "deep-research",
+        "harness",
+        "langchain",
+        "langgraph",
+        "langmanus",
+        "llm",
+        "multi-agent",
+        "nodejs",
+        "podcast",
+        "python",
+        "superagent",
+        "typescript"
+      ],
+      "url": "https://github.com/bytedance/deer-flow",
+      "rank_change": null,
+      "emerging_score": 23.34,
+      "emerging_evidence": {
+        "repo_age_days": 601,
+        "first_observed_days": 265,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 1,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 4.97,
+        "signals": []
+      }
+    },
+    {
+      "rank": 10,
       "full_name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "about": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -2479,29 +910,24 @@
       "summary": "",
       "summary_en": "",
       "language": "Python",
-      "stars": 88404,
-      "forks": 7855,
-      "issues": 59,
+      "stars": 88654,
+      "forks": 7876,
+      "issues": 66,
       "today_stars": 0,
-      "growth_score": 326.3,
+      "growth_score": 275.6,
       "growth_source": "history_delta",
       "growth_confidence": "high",
-      "hotness_score": 8.63,
+      "hotness_score": 8.78,
       "score_breakdown": {
         "today_stars": 0.0,
-        "growth_rate": 5.012682,
-        "recency": 1.149186,
-        "base_stars": 2.464776
+        "growth_rate": 4.866994,
+        "recency": 1.452254,
+        "base_stars": 2.465387
       },
       "discovery_status": "verified",
       "watchlist": false,
       "first_observed_at": "2026-06-05",
       "trend_7d": [
-        {
-          "date": "2026-12-17",
-          "growth": 310.9,
-          "confidence": "high"
-        },
         {
           "date": "2026-12-18",
           "growth": 269.7,
@@ -2530,6 +956,11 @@
         {
           "date": "2026-12-28",
           "growth": 326.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 275.6,
           "confidence": "high"
         }
       ],
@@ -2561,19 +992,337 @@
       ],
       "url": "https://github.com/mvanhorn/last30days-skill",
       "rank_change": null,
-      "emerging_score": -21.5,
+      "emerging_score": -24.92,
       "emerging_evidence": {
-        "repo_age_days": 338,
-        "first_observed_days": 206,
-        "observations_in_lookback": 21,
-        "prior_main_rank_days": 21,
+        "repo_age_days": 339,
+        "first_observed_days": 207,
+        "observations_in_lookback": 22,
+        "prior_main_rank_days": 22,
         "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 1.22,
+        "acceleration_ratio": 0.98,
+        "signals": []
+      }
+    }
+  ],
+  "ai_app_top20": [
+    {
+      "rank": 1,
+      "full_name": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "about": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "readme_highlight": "Agent Reach 没有官方代币、币、投资产品、领取手续费活动、钱包连接，也没有 Solana/Pump.fun 项目。任何借用 Agent Reach 名字、GitHub 地址或作者身份的加密项目都与本仓库无关，请勿据此连接钱包或领取任何费用。",
+      "intro": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. Agent Reach 没有官方代币、币、投资产品、领取手续费活动、钱包连接，也没有 Solana/Pump.fun 项目。任何借用 Agent Reach 名字、GitHub 地址或作者身份的加密项目都与本仓库无关，请勿据此连接钱包或领取任何费用。",
+      "intro_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. Agent Reach 没有官方代币、币、投资产品、领取手续费活动、钱包连接，也没有 Solana/Pump.fun 项目。任何借用 Agent Reach 名字、GitHub 地址或作者身份的加密项目都与本仓库无关，请勿据此连接钱包或领取任何费用。",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 129852,
+      "forks": 11669,
+      "issues": 310,
+      "today_stars": 1682,
+      "growth_score": 1682.0,
+      "growth_source": "trending",
+      "growth_confidence": "high",
+      "hotness_score": 22.42,
+      "score_breakdown": {
+        "today_stars": 12.860183,
+        "growth_rate": 6.430092,
+        "recency": 0.580321,
+        "base_stars": 2.547978
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-04-13",
+      "trend_7d": [
+        {
+          "date": "2026-11-06",
+          "growth": 494.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-11-07",
+          "growth": 325.1,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-11-08",
+          "growth": 302.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-11-09",
+          "growth": 318.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 1925.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 2228.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 1682.0,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "accelerating",
+      "created_at": "2026-02-24T02:10:24Z",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code",
+        "cli",
+        "cursor",
+        "free-api",
+        "llm-tools",
+        "mcp",
+        "python",
+        "reddit-scraper",
+        "twitter-scraper",
+        "web-scraper",
+        "xiaohongshu",
+        "youtube-transcript"
+      ],
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "rank_change": null,
+      "emerging_score": 27.9,
+      "emerging_evidence": {
+        "repo_age_days": 308,
+        "first_observed_days": 260,
+        "observations_in_lookback": 2,
+        "prior_main_rank_days": 2,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 0.81,
         "signals": []
       }
     },
     {
-      "rank": 18,
+      "rank": 2,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "about": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "readme_highlight": "Third parties: the optional pixel effects route runs pixelfx by Patch, a separate MIT project that you clone yourself; it is not bundled here. Every render writes a CREDITS.txt: keep it with the frames and credit pixelfx in your game. pixelfx in turn credits Sprite Fusion's pixel-art VFX by Hugo Duprez (MIT) and...",
+      "intro": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Third parties: the optional pixel effects route runs pixelfx by Patch, a separate MIT project that you clone yourself; it is not bundled here. Every render writes a CREDITS.txt: keep it with the frames and credit pixelfx in your game. pixelfx in turn credits Sprite Fusion's pixel-art VFX by Hugo Duprez (MIT) and...",
+      "intro_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Third parties: the optional pixel effects route runs pixelfx by Patch, a separate MIT project that you clone yourself; it is not bundled here. Every render writes a CREDITS.txt: keep it with the frames and credit pixelfx in your game. pixelfx in turn credits Sprite Fusion's pixel-art VFX by Hugo Duprez (MIT) and...",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 12491,
+      "forks": 1036,
+      "issues": 0,
+      "today_stars": 2028,
+      "growth_score": 2028.0,
+      "growth_source": "trending",
+      "growth_confidence": "high",
+      "hotness_score": 21.82,
+      "score_breakdown": {
+        "today_stars": 13.183864,
+        "growth_rate": 6.591932,
+        "recency": 0.0,
+        "base_stars": 2.041308
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-12-25",
+      "trend_7d": [
+        {
+          "date": "2026-12-25",
+          "growth": 127.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 519.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 770.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 1490.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 2028.0,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": false,
+      "streak_days": 5,
+      "lifecycle": "building",
+      "created_at": null,
+      "topics": [],
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank_change": null,
+      "emerging_score": 28.3,
+      "emerging_evidence": {
+        "repo_age_days": null,
+        "first_observed_days": 4,
+        "observations_in_lookback": 4,
+        "prior_main_rank_days": 4,
+        "prior_emerging_rank_days": 1,
+        "acceleration_ratio": 2.19,
+        "signals": [
+          "newly_discovered",
+          "accelerating"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "full_name": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "about": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "readme_highlight": "Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.",
+      "intro": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端. Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.",
+      "intro_en": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端. Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Rust",
+      "stars": 4968,
+      "forks": 2072,
+      "issues": 0,
+      "today_stars": 1875,
+      "growth_score": 1875.0,
+      "growth_source": "trending",
+      "growth_confidence": "high",
+      "hotness_score": 21.41,
+      "score_breakdown": {
+        "today_stars": 13.048133,
+        "growth_rate": 6.524066,
+        "recency": 0.0,
+        "base_stars": 1.841811
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-12-28",
+      "trend_7d": [
+        {
+          "date": "2026-12-28",
+          "growth": 873.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 1875.0,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": false,
+      "streak_days": 2,
+      "lifecycle": "building",
+      "created_at": null,
+      "topics": [],
+      "url": "https://github.com/thisnick/agent-wechat",
+      "rank_change": null,
+      "emerging_score": 36.92,
+      "emerging_evidence": {
+        "repo_age_days": null,
+        "first_observed_days": 0,
+        "observations_in_lookback": 1,
+        "prior_main_rank_days": 1,
+        "prior_emerging_rank_days": 1,
+        "acceleration_ratio": 2.15,
+        "signals": [
+          "newly_discovered",
+          "accelerating"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "about": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "readme_highlight": "Impeccable writes its working files under .impeccable/. A few are shared project artifacts and belong in the repo: config.json, live/config.json, design.json, design-full.md, surfaces/.md, critique/ignore.md, and audit/ignore.md. Critique reports stay local unless reports.commit is true. Keep PRODUCT.md and DESIGN.md...",
+      "intro": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. Impeccable writes its working files under .impeccable/. A few are shared project artifacts and belong in the repo: config.json, live/config.json, design.json, design-full.md, surfaces/.md, critique/ignore.md, and audit/ignore.md. Critique reports stay local unless reports.commit is true. Keep PRODUCT.md and DESIGN.md...",
+      "intro_en": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. Impeccable writes its working files under .impeccable/. A few are shared project artifacts and belong in the repo: config.json, live/config.json, design.json, design-full.md, surfaces/.md, critique/ignore.md, and audit/ignore.md. Critique reports stay local unless reports.commit is true. Keep PRODUCT.md and DESIGN.md...",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Rust",
+      "stars": 132682,
+      "forks": 8140,
+      "issues": 0,
+      "today_stars": 528,
+      "growth_score": 528.0,
+      "growth_source": "trending",
+      "growth_confidence": "high",
+      "hotness_score": 18.84,
+      "score_breakdown": {
+        "today_stars": 10.856549,
+        "growth_rate": 5.428274,
+        "recency": 0.0,
+        "base_stars": 2.552644
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-10-28",
+      "trend_7d": [
+        {
+          "date": "2026-10-28",
+          "growth": 1471.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-10-30",
+          "growth": 2299.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-10-31",
+          "growth": 1339.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 528.0,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": false,
+      "streak_days": 4,
+      "lifecycle": "building",
+      "created_at": null,
+      "topics": [],
+      "url": "https://github.com/pbakaus/impeccable",
+      "rank_change": null,
+      "emerging_score": 27.14,
+      "emerging_evidence": {
+        "repo_age_days": null,
+        "first_observed_days": 62,
+        "observations_in_lookback": 0,
+        "prior_main_rank_days": 0,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": null,
+        "signals": [
+          "low_prior_exposure"
+        ]
+      }
+    },
+    {
+      "rank": 5,
       "full_name": "infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "about": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
@@ -2585,29 +1334,24 @@
       "summary": "",
       "summary_en": "",
       "language": "Go",
-      "stars": 96213,
-      "forks": 11799,
-      "issues": 1265,
-      "today_stars": 0,
-      "growth_score": 230.7,
-      "growth_source": "history_delta",
+      "stars": 96493,
+      "forks": 11837,
+      "issues": 974,
+      "today_stars": 273,
+      "growth_score": 273.0,
+      "growth_source": "trending",
       "growth_confidence": "high",
-      "hotness_score": 8.63,
+      "hotness_score": 18.51,
       "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 4.713669,
-        "recency": 1.429003,
-        "base_stars": 2.483094
+        "today_stars": 9.717638,
+        "growth_rate": 4.858819,
+        "recency": 1.454621,
+        "base_stars": 2.483723
       },
       "discovery_status": "verified",
       "watchlist": false,
       "first_observed_at": "2026-04-08",
       "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 29.4,
-          "confidence": "high"
-        },
         {
           "date": "2026-12-23",
           "growth": 32.1,
@@ -2637,6 +1381,11 @@
           "date": "2026-12-28",
           "growth": 230.7,
           "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 273.0,
+          "confidence": "high"
         }
       ],
       "trend_ready": true,
@@ -2663,73 +1412,489 @@
       ],
       "url": "https://github.com/infiniflow/ragflow",
       "rank_change": null,
-      "emerging_score": 23.57,
+      "emerging_score": 19.52,
       "emerging_evidence": {
-        "repo_age_days": 1112,
-        "first_observed_days": 264,
-        "observations_in_lookback": 25,
-        "prior_main_rank_days": 0,
+        "repo_age_days": 1113,
+        "first_observed_days": 265,
+        "observations_in_lookback": 26,
+        "prior_main_rank_days": 1,
         "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 7.16,
-        "signals": [
-          "low_prior_exposure"
-        ]
+        "acceleration_ratio": 2.74,
+        "signals": []
       }
     },
     {
-      "rank": 19,
-      "full_name": "fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "about": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "readme_highlight": "anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.",
-      "intro": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.",
-      "intro_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.",
+      "rank": 6,
+      "full_name": "morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "about": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "readme_highlight": "Wondering whether you need Hopper, whether your app gets uploaded, or what to do when something breaks? The FAQ has answers, and you're always welcome to ask on Discord.",
+      "intro": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools. Wondering whether you need Hopper, whether your app gets uploaded, or what to do when something breaks? The FAQ has answers, and you're always welcome to ask on Discord.",
+      "intro_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools. Wondering whether you need Hopper, whether your app gets uploaded, or what to do when something breaks? The FAQ has answers, and you're always welcome to ask on Discord.",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "TypeScript",
+      "stars": 515255,
+      "forks": 121973,
+      "issues": 1101,
+      "today_stars": 0,
+      "growth_score": 1557.8,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 10.71,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 6.363732,
+        "recency": 1.498954,
+        "base_stars": 2.846239
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-10-06",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 1059.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 1014.1,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 885.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 880.8,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 965.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 1311.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 1557.8,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "steady",
+      "created_at": "2026-04-14T00:51:32Z",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "blood",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "touhou",
+        "typescript"
+      ],
+      "url": "https://github.com/morluto/rea",
+      "rank_change": null,
+      "emerging_score": -27.72,
+      "emerging_evidence": {
+        "repo_age_days": 259,
+        "first_observed_days": 84,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 27,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.48,
+        "signals": []
+      }
+    },
+    {
+      "rank": 7,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "about": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "readme_highlight": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.",
+      "intro": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "intro_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "intro_zh": "",
+      "intro_source": "about",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 175561,
+      "forks": 18175,
+      "issues": 244,
+      "today_stars": 0,
+      "growth_score": 1056.2,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 9.78,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 6.02762,
+        "recency": 1.141179,
+        "base_stars": 2.613243
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-06-21",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 1255.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 1267.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 1963.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 1280.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 1114.5,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 853.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 1056.2,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "cooling",
+      "created_at": "2025-11-30T11:36:31Z",
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro",
+        "landing-page",
+        "mobile-ui",
+        "qoder",
+        "react",
+        "tailwindcss",
+        "trae",
+        "ui-design",
+        "uikit",
+        "windsurf-ai"
+      ],
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank_change": null,
+      "emerging_score": -30.36,
+      "emerging_evidence": {
+        "repo_age_days": 394,
+        "first_observed_days": 191,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 27,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 0.98,
+        "signals": []
+      }
+    },
+    {
+      "rank": 8,
+      "full_name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "about": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "readme_highlight": "Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring...",
+      "intro": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring...",
+      "intro_en": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring...",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "TypeScript",
+      "stars": 116180,
+      "forks": 11228,
+      "issues": 310,
+      "today_stars": 0,
+      "growth_score": 684.6,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 9.68,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 5.652734,
+        "recency": 1.499738,
+        "base_stars": 2.523902
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-04-25",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 714.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 607.5,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 412.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 531.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 579.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 671.9,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 684.6,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "steady",
+      "created_at": "2026-03-10T01:51:06Z",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
+        "mcp",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
+        "typescript",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "url": "https://github.com/heygen-com/hyperframes",
+      "rank_change": null,
+      "emerging_score": -31.94,
+      "emerging_evidence": {
+        "repo_age_days": 294,
+        "first_observed_days": 248,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 27,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.15,
+        "signals": []
+      }
+    },
+    {
+      "rank": 9,
+      "full_name": "cheaper-inference/OmniRoute",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "about": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "readme_highlight": "OmniRoute puts the free tiers of dozens of AI providers behind a single /v1 API, along with your paid keys and any custom OpenAI-compatible or Anthropic endpoint. It picks a route for each request and moves to the next provider when one hits its limit. It tracks every quota, so you know what is left, and prompt...",
+      "intro": "11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. OmniRoute puts the free tiers of dozens of AI providers behind a single /v1 API, along with your paid keys and any custom OpenAI-compatible or Anthropic endpoint. It picks a route for each request and...",
+      "intro_en": "11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. OmniRoute puts the free tiers of dozens of AI providers behind a single /v1 API, along with your paid keys and any custom OpenAI-compatible or Anthropic endpoint. It picks a route for each request and...",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "TypeScript",
+      "stars": 97620,
+      "forks": 15660,
+      "issues": 474,
+      "today_stars": 0,
+      "growth_score": 369.3,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 9.11,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 5.11953,
+        "recency": 1.500471,
+        "base_stars": 2.486236
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-07-27",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 236.8,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 215.9,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 256.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 295.7,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 291.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 334.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 369.3,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "accelerating",
+      "created_at": "2026-02-13T12:38:31Z",
+      "topics": [
+        "a2a",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cline",
+        "codex",
+        "copilot",
+        "cursor",
+        "deepseek",
+        "free-ai",
+        "gemini",
+        "kimi",
+        "llm-gateway",
+        "mcp",
+        "openai",
+        "openai-proxy",
+        "qwen",
+        "token-saver"
+      ],
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "rank_change": null,
+      "emerging_score": -34.5,
+      "emerging_evidence": {
+        "repo_age_days": 319,
+        "first_observed_days": 154,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 27,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.2,
+        "signals": []
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "farion1231/cc-switch",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "about": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "readme_highlight": "- 90+ provider presets — Pick a preset and enter your key to add a provider, or create a custom configuration. The add panel lets you search by name (including Chinese names) and domain, and a vendor's different plans and regions are merged into one row - Key fields only — Switching replaces only the connection...",
+      "intro": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io. - 90+ provider presets — Pick a preset and enter your key to add a provider, or create a custom configuration. The add panel lets you search by name (including Chinese names) and domain, and a vendor's different plans and regions are merged into one row - Key fields only — Switching replaces only the connection...",
+      "intro_en": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io. - 90+ provider presets — Pick a preset and enter your key to add a provider, or create a custom configuration. The add panel lets you search by name (including Chinese names) and domain, and a vendor's different plans and regions are merged into one row - Key fields only — Switching replaces only the connection...",
       "intro_zh": "",
       "intro_source": "about+readme",
       "summary": "",
       "summary_en": "",
       "language": "Rust",
-      "stars": 15112,
-      "forks": 1106,
-      "issues": 45,
+      "stars": 164985,
+      "forks": 10675,
+      "issues": 811,
       "today_stars": 0,
-      "growth_score": 265.8,
+      "growth_score": 323.0,
       "growth_source": "history_delta",
       "growth_confidence": "high",
-      "hotness_score": 8.42,
+      "hotness_score": 9.1,
       "score_breakdown": {
         "today_stars": 0.0,
-        "growth_rate": 4.835769,
-        "recency": 1.500736,
-        "base_stars": 2.082525
+        "growth_rate": 5.00391,
+        "recency": 1.495513,
+        "base_stars": 2.599798
       },
       "discovery_status": "verified",
       "watchlist": false,
-      "first_observed_at": "2026-12-18",
+      "first_observed_at": "2026-04-11",
       "trend_7d": [
         {
-          "date": "2026-12-22",
-          "growth": 803.0,
-          "confidence": "high"
-        },
-        {
           "date": "2026-12-23",
-          "growth": 648.0,
+          "growth": 277.9,
           "confidence": "high"
         },
         {
           "date": "2026-12-24",
-          "growth": 378.0,
+          "growth": 273.1,
           "confidence": "high"
         },
         {
           "date": "2026-12-25",
-          "growth": 427.3,
+          "growth": 261.9,
           "confidence": "high"
         },
         {
           "date": "2026-12-26",
-          "growth": 202.6,
+          "growth": 195.4,
           "confidence": "high"
         },
         {
@@ -2739,312 +1904,1082 @@
         },
         {
           "date": "2026-12-28",
-          "growth": 265.8,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "cooling",
-      "created_at": "2024-12-09T02:51:21Z",
-      "topics": [
-        "ai-notetaker",
-        "byok",
-        "gpui",
-        "local-first",
-        "mcp",
-        "meeting-notes",
-        "notetaking",
-        "open-source",
-        "privacy",
-        "rust",
-        "sqlite",
-        "typescript",
-        "whisper"
-      ],
-      "url": "https://github.com/fastrepl/anarlog",
-      "rank_change": null,
-      "emerging_score": 1.93,
-      "emerging_evidence": {
-        "repo_age_days": 749,
-        "first_observed_days": 10,
-        "observations_in_lookback": 10,
-        "prior_main_rank_days": 10,
-        "prior_emerging_rank_days": 1,
-        "acceleration_ratio": 0.96,
-        "signals": []
-      }
-    },
-    {
-      "rank": 20,
-      "full_name": "bytedance/deer-flow",
-      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "about": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "readme_highlight": "DeerFlow (Deep Exploration and Efficient Research Flow) is an open-source super agent harness that orchestrates sub-agents, memory, and sandboxes to do almost anything — powered by extensible skills.",
-      "intro": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. DeerFlow (Deep Exploration and Efficient Research Flow) is an open-source super agent harness that orchestrates sub-agents, memory, and sandboxes to do almost anything — powered by extensible skills.",
-      "intro_en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. DeerFlow (Deep Exploration and Efficient Research Flow) is an open-source super agent harness that orchestrates sub-agents, memory, and sandboxes to do almost anything — powered by extensible skills.",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 87046,
-      "forks": 12461,
-      "issues": 1231,
-      "today_stars": 0,
-      "growth_score": 190.3,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 8.38,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 4.547816,
-        "recency": 1.367511,
-        "base_stars": 2.461426
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-04-08",
-      "trend_7d": [
-        {
-          "date": "2026-12-22",
-          "growth": 25.1,
+          "growth": 245.6,
           "confidence": "high"
         },
         {
-          "date": "2026-12-23",
-          "growth": 39.1,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-24",
-          "growth": 18.1,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-25",
-          "growth": 27.9,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-26",
-          "growth": 21.7,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 23.6,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 190.3,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": true,
-      "streak_days": 7,
-      "lifecycle": "accelerating",
-      "created_at": "2025-05-07T02:50:19Z",
-      "topics": [
-        "agent",
-        "agentic",
-        "agentic-framework",
-        "agentic-workflow",
-        "ai",
-        "ai-agents",
-        "deep-research",
-        "harness",
-        "langchain",
-        "langgraph",
-        "langmanus",
-        "llm",
-        "multi-agent",
-        "nodejs",
-        "podcast",
-        "python",
-        "superagent",
-        "typescript"
-      ],
-      "url": "https://github.com/bytedance/deer-flow",
-      "rank_change": null,
-      "emerging_score": 22.49,
-      "emerging_evidence": {
-        "repo_age_days": 600,
-        "first_observed_days": 264,
-        "observations_in_lookback": 26,
-        "prior_main_rank_days": 0,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 7.8,
-        "signals": [
-          "low_prior_exposure"
-        ]
-      }
-    }
-  ],
-  "ai_emerging_top10": [
-    {
-      "rank": 1,
-      "full_name": "thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "about": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "readme_highlight": "Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.",
-      "intro": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端. Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.",
-      "intro_en": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端. Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.",
-      "intro_zh": "",
-      "intro_source": "about+readme",
-      "summary": "",
-      "summary_en": "",
-      "language": "Rust",
-      "stars": 3330,
-      "forks": 1528,
-      "issues": 0,
-      "today_stars": 873,
-      "growth_score": 873.0,
-      "growth_source": "trending",
-      "growth_confidence": "high",
-      "hotness_score": 19.34,
-      "score_breakdown": {
-        "today_stars": 11.725787,
-        "growth_rate": 5.862894,
-        "recency": 0.0,
-        "base_stars": 1.755261
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-12-28",
-      "trend_7d": [
-        {
-          "date": "2026-12-28",
-          "growth": 873.0,
-          "confidence": "high"
-        }
-      ],
-      "trend_ready": false,
-      "streak_days": 1,
-      "lifecycle": "building",
-      "created_at": null,
-      "topics": [],
-      "url": "https://github.com/thisnick/agent-wechat",
-      "rank_change": null,
-      "emerging_score": 33.31,
-      "emerging_evidence": {
-        "repo_age_days": null,
-        "first_observed_days": 0,
-        "observations_in_lookback": 0,
-        "prior_main_rank_days": 0,
-        "prior_emerging_rank_days": 0,
-        "acceleration_ratio": null,
-        "signals": [
-          "newly_discovered",
-          "low_prior_exposure"
-        ]
-      }
-    },
-    {
-      "rank": 2,
-      "full_name": "rlaope/oh-my-hermes",
-      "description": "⚚ The agentic coding framework built for hermes agent",
-      "about": "⚚ The agentic coding framework built for hermes agent",
-      "readme_highlight": "The agentic coding framework built for Hermes-Agent",
-      "intro": "⚚ The agentic coding framework built for hermes agent",
-      "intro_en": "⚚ The agentic coding framework built for hermes agent",
-      "intro_zh": "",
-      "intro_source": "about",
-      "summary": "",
-      "summary_en": "",
-      "language": "Python",
-      "stars": 6926,
-      "forks": 593,
-      "issues": 62,
-      "today_stars": 0,
-      "growth_score": 35.1,
-      "growth_source": "history_delta",
-      "growth_confidence": "high",
-      "hotness_score": 6.52,
-      "score_breakdown": {
-        "today_stars": 0.0,
-        "growth_rate": 3.104356,
-        "recency": 1.499153,
-        "base_stars": 1.913702
-      },
-      "discovery_status": "verified",
-      "watchlist": false,
-      "first_observed_at": "2026-09-14",
-      "trend_7d": [
-        {
-          "date": "2026-12-15",
-          "growth": 26.6,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-16",
-          "growth": 28.8,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-17",
-          "growth": 24.9,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-20",
-          "growth": 16.2,
-          "confidence": "medium"
-        },
-        {
-          "date": "2026-12-21",
-          "growth": 21.8,
-          "confidence": "high"
-        },
-        {
-          "date": "2026-12-27",
-          "growth": 8.5,
-          "confidence": "medium"
-        },
-        {
-          "date": "2026-12-28",
-          "growth": 35.1,
+          "date": "2026-12-29",
+          "growth": 323.0,
           "confidence": "high"
         }
       ],
       "trend_ready": true,
       "streak_days": 7,
       "lifecycle": "steady",
-      "created_at": "2026-06-03T13:00:34Z",
+      "created_at": "2025-08-04T14:16:16Z",
       "topics": [
-        "agent",
-        "ai",
-        "ai-agent",
         "ai-tools",
         "claude-code",
         "codex",
-        "coding-agent",
-        "deepseek",
+        "deepseek-harness",
         "desktop-app",
-        "hermes-agent",
-        "hermes-skill",
-        "multi-agent",
-        "ollama",
-        "qwen",
+        "grok",
+        "grokbuild",
+        "hermes",
+        "kimi-code",
+        "mcp",
+        "open-source",
+        "opencode",
+        "pi",
+        "provider-management",
+        "rust",
         "skills",
-        "tauri"
+        "skills-management",
+        "tauri",
+        "wsl-support"
       ],
-      "url": "https://github.com/rlaope/oh-my-hermes",
+      "url": "https://github.com/farion1231/cc-switch",
       "rank_change": null,
-      "emerging_score": 14.04,
+      "emerging_score": -34.46,
       "emerging_evidence": {
-        "repo_age_days": 208,
-        "first_observed_days": 105,
-        "observations_in_lookback": 17,
-        "prior_main_rank_days": 0,
+        "repo_age_days": 512,
+        "first_observed_days": 262,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 27,
         "prior_emerging_rank_days": 0,
-        "acceleration_ratio": 2.26,
-        "signals": [
-          "accelerating",
-          "low_prior_exposure"
-        ]
+        "acceleration_ratio": 1.51,
+        "signals": []
+      }
+    },
+    {
+      "rank": 11,
+      "full_name": "career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+      "about": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+      "readme_highlight": "What is career-ops? career-ops (career-ops.org, also known as careerops) is an open-source AI job search that runs locally in your AI coding CLI (Claude Code, Codex, OpenCode and others) and leaves every decision to you. It evaluates job offers against your CV, generates ATS-tailored PDFs, finds the right person to...",
+      "intro": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. What is career-ops? career-ops (career-ops.org, also known as careerops) is an open-source AI job search that runs locally in your AI...",
+      "intro_en": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. What is career-ops? career-ops (career-ops.org, also known as careerops) is an open-source AI job search that runs locally in your AI...",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "JavaScript",
+      "stars": 91522,
+      "forks": 16480,
+      "issues": 936,
+      "today_stars": 0,
+      "growth_score": 237.0,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 8.71,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 4.736891,
+        "recency": 1.499179,
+        "base_stars": 2.472277
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-07-27",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 189.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 222.9,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 135.5,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 194.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 185.9,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 306.1,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 237.0,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "accelerating",
+      "created_at": "2026-04-04T18:21:18Z",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career-ops",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-plugin",
+        "cover-letter",
+        "gemini-cli-extension",
+        "good-first-issue",
+        "interview-preparation",
+        "job-application",
+        "job-board",
+        "job-hunting",
+        "job-search",
+        "job-search-tools",
+        "mcp",
+        "open-source",
+        "resume"
+      ],
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "rank_change": null,
+      "emerging_score": -30.74,
+      "emerging_evidence": {
+        "repo_age_days": 268,
+        "first_observed_days": 154,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 24,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.04,
+        "signals": []
+      }
+    },
+    {
+      "rank": 12,
+      "full_name": "paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "about": "The open-source app everyone uses to manage agents at work",
+      "readme_highlight": "Paperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.",
+      "intro": "The open-source app everyone uses to manage agents at work. Paperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.",
+      "intro_en": "The open-source app everyone uses to manage agents at work. Paperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "TypeScript",
+      "stars": 125172,
+      "forks": 20864,
+      "issues": 6762,
+      "today_stars": 0,
+      "growth_score": 212.8,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 8.68,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 4.644071,
+        "recency": 1.499163,
+        "base_stars": 2.540035
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-10-25",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 199.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 205.8,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 216.1,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 201.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 197.7,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 232.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 212.8,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "steady",
+      "created_at": "2026-03-02T15:01:51Z",
+      "topics": [
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "ai-governance",
+        "ai-tools",
+        "autonomous-agents",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "hermes",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "openclaw",
+        "project-management",
+        "workflow-automation"
+      ],
+      "url": "https://github.com/paperclipai/paperclip",
+      "rank_change": null,
+      "emerging_score": -37.26,
+      "emerging_evidence": {
+        "repo_age_days": 302,
+        "first_observed_days": 65,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 27,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.01,
+        "signals": []
+      }
+    },
+    {
+      "rank": 13,
+      "full_name": "Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "about": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "readme_highlight": "Type /graphify in your AI coding assistant and it maps your entire project (code, docs, PDFs, images, videos) into a knowledge graph you can query instead of grepping through files.",
+      "intro": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. Type /graphify in your AI coding assistant and it maps your entire project (code, docs, PDFs, images, videos) into a knowledge graph you can query instead of grepping through files.",
+      "intro_en": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. Type /graphify in your AI coding assistant and it maps your entire project (code, docs, PDFs, images, videos) into a knowledge graph you can query instead of grepping through files.",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 166326,
+      "forks": 16083,
+      "issues": 2122,
+      "today_stars": 0,
+      "growth_score": 444.3,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 8.66,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 5.27918,
+        "recency": 0.782763,
+        "base_stars": 2.601549
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-07-04",
+      "trend_7d": [
+        {
+          "date": "2026-12-18",
+          "growth": 349.5,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-19",
+          "growth": 300.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-21",
+          "growth": 408.1,
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 365.6,
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 296.2,
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 400.8,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 444.3,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "steady",
+      "created_at": "2026-04-03T15:49:07Z",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-search",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "gemini",
+        "graphify",
+        "graphrag",
+        "knowledge-graph",
+        "leiden",
+        "llm",
+        "mcp",
+        "openclaw",
+        "rag",
+        "skills",
+        "tree-sitter"
+      ],
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "rank_change": null,
+      "emerging_score": -9.1,
+      "emerging_evidence": {
+        "repo_age_days": 270,
+        "first_observed_days": 178,
+        "observations_in_lookback": 17,
+        "prior_main_rank_days": 16,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.25,
+        "signals": []
+      }
+    },
+    {
+      "rank": 14,
+      "full_name": "Comfy-Org/ComfyUI",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "about": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "readme_highlight": "- ComfyUI natively supports the latest open-source state of the art models. - It is by far the most optimized inference engine for diffusion models in the world with a focus on local consumer hardware. - Can run even the biggest open source models on as low as 4GB vram + 8GB ram relatively quickly (saturating your GPU...",
+      "intro": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. - ComfyUI natively supports the latest open-source state of the art models. - It is by far the most optimized inference engine for diffusion models in the world with a focus on local consumer hardware. - Can run even the biggest open source models on as low as 4GB vram + 8GB ram relatively quickly (saturating your GPU...",
+      "intro_en": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. - ComfyUI natively supports the latest open-source state of the art models. - It is by far the most optimized inference engine for diffusion models in the world with a focus on local consumer hardware. - Can run even the biggest open source models on as low as 4GB vram + 8GB ram relatively quickly (saturating your GPU...",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 153768,
+      "forks": 18591,
+      "issues": 5993,
+      "today_stars": 0,
+      "growth_score": 185.2,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 8.6,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 4.524426,
+        "recency": 1.487304,
+        "base_stars": 2.584561
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-04-08",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 169.5,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 171.7,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 146.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 146.8,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 225.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 209.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 185.2,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "steady",
+      "created_at": "2023-01-17T03:15:56Z",
+      "topics": [
+        "ai",
+        "comfy",
+        "comfyui",
+        "python",
+        "pytorch",
+        "stable-diffusion"
+      ],
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "rank_change": null,
+      "emerging_score": -37.88,
+      "emerging_evidence": {
+        "repo_age_days": 1442,
+        "first_observed_days": 265,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 27,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 0.96,
+        "signals": []
+      }
+    },
+    {
+      "rank": 15,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "about": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "readme_highlight": "Current release: V23.7.0. AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview. Apply and recovery remain experimental. Read the AAS Core preview guide for local MCP setup and exact trust boundaries.",
+      "intro": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. Current release: V23.7.0. AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview. Apply and recovery remain experimental. Read the AAS Core preview guide for local MCP setup and exact trust boundaries.",
+      "intro_en": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. Current release: V23.7.0. AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview. Apply and recovery remain experimental. Read the AAS Core preview guide for local MCP setup and exact trust boundaries.",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 55897,
+      "forks": 8003,
+      "issues": 38,
+      "today_stars": 0,
+      "growth_score": 207.3,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 8.44,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 4.621511,
+        "recency": 1.454854,
+        "base_stars": 2.365576
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-07-17",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 539.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 257.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 171.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 132.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 197.7,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 312.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 207.3,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "steady",
+      "created_at": "2026-01-14T17:48:09Z",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rank_change": null,
+      "emerging_score": 2.61,
+      "emerging_evidence": {
+        "repo_age_days": 348,
+        "first_observed_days": 165,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 7,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 0.97,
+        "signals": []
+      }
+    },
+    {
+      "rank": 16,
+      "full_name": "rtk-ai/rtk",
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "about": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "readme_highlight": "① Install & forget: up to 90% less command output. Test runs, diffs, logs and builds are compressed before your agent reads them. 100+ commands, under 25 ms per command, no config, nothing changes in how you work. rtk gain shows what you saved.",
+      "intro": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies. ① Install & forget: up to 90% less command output. Test runs, diffs, logs and builds are compressed before your agent reads them. 100+ commands, under 25 ms per command, no config, nothing changes in how you work. rtk gain shows what you saved.",
+      "intro_en": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies. ① Install & forget: up to 90% less command output. Test runs, diffs, logs and builds are compressed before your agent reads them. 100+ commands, under 25 ms per command, no config, nothing changes in how you work. rtk gain shows what you saved.",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Rust",
+      "stars": 91666,
+      "forks": 5969,
+      "issues": 1784,
+      "today_stars": 0,
+      "growth_score": 169.8,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 8.41,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 4.449698,
+        "recency": 1.482913,
+        "base_stars": 2.472617
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-04-09",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 133.5,
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 123.5,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 105.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 92.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 100.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 161.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 169.8,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "steady",
+      "created_at": "2026-01-22T16:54:16Z",
+      "topics": [
+        "agentic-coding",
+        "ai-coding",
+        "anthropic",
+        "claude-code",
+        "cli",
+        "command-line-tool",
+        "cost-reduction",
+        "developer-tools",
+        "llm",
+        "open-source",
+        "productivity",
+        "rust",
+        "token-optimization"
+      ],
+      "url": "https://github.com/rtk-ai/rtk",
+      "rank_change": null,
+      "emerging_score": 11.63,
+      "emerging_evidence": {
+        "repo_age_days": 340,
+        "first_observed_days": 264,
+        "observations_in_lookback": 23,
+        "prior_main_rank_days": 3,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.44,
+        "signals": []
+      }
+    },
+    {
+      "rank": 17,
+      "full_name": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "about": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "readme_highlight": "Vibe-Trading turns finance questions into research reports, runnable backtests and paper portfolios. You can also authorize a supported broker to execute live trades within a mandate you set and can halt. Your funds stay with the broker.",
+      "intro": "\"Vibe-Trading: Your Personal Trading Agent\". Vibe-Trading turns finance questions into research reports, runnable backtests and paper portfolios. You can also authorize a supported broker to execute live trades within a mandate you set and can halt. Your funds stay with the broker.",
+      "intro_en": "\"Vibe-Trading: Your Personal Trading Agent\". Vibe-Trading turns finance questions into research reports, runnable backtests and paper portfolios. You can also authorize a supported broker to execute live trades within a mandate you set and can halt. Your funds stay with the broker.",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 44797,
+      "forks": 6993,
+      "issues": 144,
+      "today_stars": 0,
+      "growth_score": 265.7,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 8.35,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 4.835444,
+        "recency": 1.196613,
+        "base_stars": 2.317672
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-06-04",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 744.0,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 406.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 343.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 186.1,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 327.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 327.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 265.7,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "cooling",
+      "created_at": "2026-04-01T09:52:20Z",
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "rank_change": null,
+      "emerging_score": -4.32,
+      "emerging_evidence": {
+        "repo_age_days": 272,
+        "first_observed_days": 208,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 11,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 0.95,
+        "signals": []
+      }
+    },
+    {
+      "rank": 18,
+      "full_name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "about": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "readme_highlight": "- Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin, the bot replies using your community docs. See deploy a multi-platform AI bot in 5 minutes and connect DeepSeek to WeChat, Discord, and Telegram. - Help your team:...",
+      "intro": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica. - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new...",
+      "intro_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica. - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new...",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 27853,
+      "forks": 2624,
+      "issues": 160,
+      "today_stars": 0,
+      "growth_score": 208.4,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 8.34,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 4.626071,
+        "recency": 1.495329,
+        "base_stars": 2.21484
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-12-09",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 128.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 121.5,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 188.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 181.9,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 170.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 226.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 208.4,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "accelerating",
+      "created_at": "2022-12-07T08:48:02Z",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
+      "url": "https://github.com/langbot-app/LangBot",
+      "rank_change": null,
+      "emerging_score": -6.96,
+      "emerging_evidence": {
+        "repo_age_days": 1483,
+        "first_observed_days": 19,
+        "observations_in_lookback": 18,
+        "prior_main_rank_days": 13,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.08,
+        "signals": []
+      }
+    },
+    {
+      "rank": 19,
+      "full_name": "unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "about": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "readme_highlight": "Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, video and audio models: Qwen4, DeepSeek-V4.1, Muse Glimmer 1.5, Qwen3.8-Flash-Next, Qwen3.8-27B, GLM-5.3-Flash, Gemma 4, Qwen-Image-2.1, MiniMax-H3, FLUX 3. Fast inference: Custom kernels and automatic MoE/engram offloading for ultra fast Qwen4...",
+      "intro": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, video and audio models: Qwen4, DeepSeek-V4.1, Muse Glimmer 1.5, Qwen3.8-Flash-Next, Qwen3.8-27B, GLM-5.3-Flash, Gemma 4, Qwen-Image-2.1, MiniMax-H3, FLUX 3. Fast inference: Custom kernels and automatic MoE/engram offloading for ultra fast Qwen4...",
+      "intro_en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, video and audio models: Qwen4, DeepSeek-V4.1, Muse Glimmer 1.5, Qwen3.8-Flash-Next, Qwen3.8-27B, GLM-5.3-Flash, Gemma 4, Qwen-Image-2.1, MiniMax-H3, FLUX 3. Fast inference: Custom kernels and automatic MoE/engram offloading for ultra fast Qwen4...",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "Python",
+      "stars": 85706,
+      "forks": 8049,
+      "issues": 1139,
+      "today_stars": 0,
+      "growth_score": 153.2,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 8.32,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 4.361195,
+        "recency": 1.498896,
+        "base_stars": 2.458069
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-07-27",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 87.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 79.3,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 74.7,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 119.9,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 123.9,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 129.8,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 153.2,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "accelerating",
+      "created_at": "2023-11-29T16:50:09Z",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "url": "https://github.com/unslothai/unsloth",
+      "rank_change": null,
+      "emerging_score": -6.23,
+      "emerging_evidence": {
+        "repo_age_days": 1125,
+        "first_observed_days": 154,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 11,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.23,
+        "signals": []
+      }
+    },
+    {
+      "rank": 20,
+      "full_name": "n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "about": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "readme_highlight": "Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the cloud, and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production.",
+      "intro": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the cloud, and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production.",
+      "intro_en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the cloud, and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production.",
+      "intro_zh": "",
+      "intro_source": "about+readme",
+      "summary": "",
+      "summary_en": "",
+      "language": "TypeScript",
+      "stars": 215950,
+      "forks": 62046,
+      "issues": 1206,
+      "today_stars": 0,
+      "growth_score": 121.3,
+      "growth_source": "history_delta",
+      "growth_confidence": "high",
+      "hotness_score": 8.32,
+      "score_breakdown": {
+        "today_stars": 0.0,
+        "growth_rate": 4.160568,
+        "recency": 1.500779,
+        "base_stars": 2.658052
+      },
+      "discovery_status": "verified",
+      "watchlist": false,
+      "first_observed_at": "2026-04-08",
+      "trend_7d": [
+        {
+          "date": "2026-12-23",
+          "growth": 76.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-24",
+          "growth": 305.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-25",
+          "growth": 152.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-26",
+          "growth": 104.4,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-27",
+          "growth": 108.2,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-28",
+          "growth": 102.6,
+          "confidence": "high"
+        },
+        {
+          "date": "2026-12-29",
+          "growth": 121.3,
+          "confidence": "high"
+        }
+      ],
+      "trend_ready": true,
+      "streak_days": 7,
+      "lifecycle": "cooling",
+      "created_at": "2019-06-22T09:24:21Z",
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations",
+        "ipaas",
+        "low-code",
+        "low-code-platform",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "n8n",
+        "no-code",
+        "self-hosted",
+        "typescript",
+        "workflow",
+        "workflow-automation"
+      ],
+      "url": "https://github.com/n8n-io/n8n",
+      "rank_change": null,
+      "emerging_score": -27.4,
+      "emerging_evidence": {
+        "repo_age_days": 2747,
+        "first_observed_days": 265,
+        "observations_in_lookback": 27,
+        "prior_main_rank_days": 21,
+        "prior_emerging_rank_days": 0,
+        "acceleration_ratio": 1.15,
+        "signals": []
       }
     }
-  ]
+  ],
+  "ai_emerging_top10": []
 }
